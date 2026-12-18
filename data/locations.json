@@ -1,0 +1,29 @@
+{
+  "locations": {
+    "Amsterdam": {"latitude": 52.3702, "longitude": 4.8952, "label": [232, 247]},
+    "Zaandam": {"latitude": 52.4385, "longitude": 4.8264, "label": [225, 209]},
+    "Leiden": {"latitude": 52.1601, "longitude": 4.4970, "label": [170, 290]},
+    "The Hague": {"latitude": 52.0705, "longitude": 4.3007, "label": [126, 330]},
+    "Delft": {"latitude": 52.0116, "longitude": 4.3571, "label": [132, 370]},
+    "Pijnacker": {"latitude": 52.0184, "longitude": 4.4314, "label": [229, 402]},
+    "Rotterdam": {"latitude": 51.9244, "longitude": 4.4777, "label": [240, 444]},
+    "De Bilt": {"latitude": 52.1080, "longitude": 5.1800, "label": [431, 300]},
+    "Utrecht": {"latitude": 52.0907, "longitude": 5.1214, "label": [340, 378]},
+    "Nieuwegein": {"latitude": 52.0300, "longitude": 5.0800, "label": [348, 419]},
+    "Wageningen": {"latitude": 51.9692, "longitude": 5.6654, "label": [514, 346]},
+    "Nijmegen": {"latitude": 51.8426, "longitude": 5.8528, "label": [534, 390]},
+    "Eindhoven": {"latitude": 51.4416, "longitude": 5.4697, "label": [458, 458]},
+    "Maastricht": {"latitude": 50.8514, "longitude": 5.6900, "label": [416, 613]},
+    "Heerlen": {"latitude": 50.8882, "longitude": 5.9795, "label": [551, 556]},
+    "Groningen": {"latitude": 53.2194, "longitude": 6.5665, "label": [594, 89]},
+    "Zwolle": {"latitude": 52.5168, "longitude": 6.0830, "label": [480, 244]},
+    "Enschede": {"latitude": 52.2215, "longitude": 6.8937, "label": [638, 295]},
+    "Dwingeloo": {"latitude": 52.8346, "longitude": 6.3698, "label": [590, 182]},
+    "’t Horntje": {"latitude": 53.0030, "longitude": 4.7870, "label": [292, 126]}
+  },
+  "caribbean": {
+    "Oranjestad": {"island": "Aruba", "anchor": [53, 572], "label": [53, 602]},
+    "Willemstad": {"island": "Curaçao", "anchor": [135, 584], "label": [135, 602]}
+  },
+  "outside_scope": ["Leuven"]
+}

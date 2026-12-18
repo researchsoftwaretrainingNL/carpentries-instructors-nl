@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+node_modules/
+standalone-map.html
+.DS_Store
+Thumbs.db
+*.xlsx
+*.zip
